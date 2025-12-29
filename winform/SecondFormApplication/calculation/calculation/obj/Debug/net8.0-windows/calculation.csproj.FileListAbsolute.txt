@@ -1,0 +1,16 @@
+C:\sojin\c#\winform\SecondFormApplication\calculation\calculation\bin\Debug\net8.0-windows\calculation.exe
+C:\sojin\c#\winform\SecondFormApplication\calculation\calculation\bin\Debug\net8.0-windows\calculation.deps.json
+C:\sojin\c#\winform\SecondFormApplication\calculation\calculation\bin\Debug\net8.0-windows\calculation.runtimeconfig.json
+C:\sojin\c#\winform\SecondFormApplication\calculation\calculation\bin\Debug\net8.0-windows\calculation.dll
+C:\sojin\c#\winform\SecondFormApplication\calculation\calculation\bin\Debug\net8.0-windows\calculation.pdb
+C:\sojin\c#\winform\SecondFormApplication\calculation\calculation\obj\Debug\net8.0-windows\calculation.Form1.resources
+C:\sojin\c#\winform\SecondFormApplication\calculation\calculation\obj\Debug\net8.0-windows\calculation.csproj.GenerateResource.cache
+C:\sojin\c#\winform\SecondFormApplication\calculation\calculation\obj\Debug\net8.0-windows\calculation.GeneratedMSBuildEditorConfig.editorconfig
+C:\sojin\c#\winform\SecondFormApplication\calculation\calculation\obj\Debug\net8.0-windows\calculation.AssemblyInfoInputs.cache
+C:\sojin\c#\winform\SecondFormApplication\calculation\calculation\obj\Debug\net8.0-windows\calculation.AssemblyInfo.cs
+C:\sojin\c#\winform\SecondFormApplication\calculation\calculation\obj\Debug\net8.0-windows\calculation.csproj.CoreCompileInputs.cache
+C:\sojin\c#\winform\SecondFormApplication\calculation\calculation\obj\Debug\net8.0-windows\calculation.dll
+C:\sojin\c#\winform\SecondFormApplication\calculation\calculation\obj\Debug\net8.0-windows\refint\calculation.dll
+C:\sojin\c#\winform\SecondFormApplication\calculation\calculation\obj\Debug\net8.0-windows\calculation.pdb
+C:\sojin\c#\winform\SecondFormApplication\calculation\calculation\obj\Debug\net8.0-windows\calculation.genruntimeconfig.cache
+C:\sojin\c#\winform\SecondFormApplication\calculation\calculation\obj\Debug\net8.0-windows\ref\calculation.dll

@@ -1,0 +1,16 @@
+C:\sojin\c#\winform\FivthFormApplication\FivthFormApplication\FivthFormApplication\bin\Debug\net8.0-windows\FivthFormApplication.exe
+C:\sojin\c#\winform\FivthFormApplication\FivthFormApplication\FivthFormApplication\bin\Debug\net8.0-windows\FivthFormApplication.deps.json
+C:\sojin\c#\winform\FivthFormApplication\FivthFormApplication\FivthFormApplication\bin\Debug\net8.0-windows\FivthFormApplication.runtimeconfig.json
+C:\sojin\c#\winform\FivthFormApplication\FivthFormApplication\FivthFormApplication\bin\Debug\net8.0-windows\FivthFormApplication.dll
+C:\sojin\c#\winform\FivthFormApplication\FivthFormApplication\FivthFormApplication\bin\Debug\net8.0-windows\FivthFormApplication.pdb
+C:\sojin\c#\winform\FivthFormApplication\FivthFormApplication\FivthFormApplication\obj\Debug\net8.0-windows\FivthFormApplication.Form1.resources
+C:\sojin\c#\winform\FivthFormApplication\FivthFormApplication\FivthFormApplication\obj\Debug\net8.0-windows\FivthFormApplication.csproj.GenerateResource.cache
+C:\sojin\c#\winform\FivthFormApplication\FivthFormApplication\FivthFormApplication\obj\Debug\net8.0-windows\FivthFormApplication.GeneratedMSBuildEditorConfig.editorconfig
+C:\sojin\c#\winform\FivthFormApplication\FivthFormApplication\FivthFormApplication\obj\Debug\net8.0-windows\FivthFormApplication.AssemblyInfoInputs.cache
+C:\sojin\c#\winform\FivthFormApplication\FivthFormApplication\FivthFormApplication\obj\Debug\net8.0-windows\FivthFormApplication.AssemblyInfo.cs
+C:\sojin\c#\winform\FivthFormApplication\FivthFormApplication\FivthFormApplication\obj\Debug\net8.0-windows\FivthFormApplication.csproj.CoreCompileInputs.cache
+C:\sojin\c#\winform\FivthFormApplication\FivthFormApplication\FivthFormApplication\obj\Debug\net8.0-windows\FivthFormApplication.dll
+C:\sojin\c#\winform\FivthFormApplication\FivthFormApplication\FivthFormApplication\obj\Debug\net8.0-windows\refint\FivthFormApplication.dll
+C:\sojin\c#\winform\FivthFormApplication\FivthFormApplication\FivthFormApplication\obj\Debug\net8.0-windows\FivthFormApplication.pdb
+C:\sojin\c#\winform\FivthFormApplication\FivthFormApplication\FivthFormApplication\obj\Debug\net8.0-windows\FivthFormApplication.genruntimeconfig.cache
+C:\sojin\c#\winform\FivthFormApplication\FivthFormApplication\FivthFormApplication\obj\Debug\net8.0-windows\ref\FivthFormApplication.dll

@@ -1,0 +1,17 @@
+C:\sojin\c#\winform\YardEquipmentManagementProgram\Yard equipment management program\Yard equipment management program\obj\Debug\net8.0-windows\Yard_equipment_management_program.Form1.resources
+C:\sojin\c#\winform\YardEquipmentManagementProgram\Yard equipment management program\Yard equipment management program\obj\Debug\net8.0-windows\Yard_equipment_management_program.Form2.resources
+C:\sojin\c#\winform\YardEquipmentManagementProgram\Yard equipment management program\Yard equipment management program\obj\Debug\net8.0-windows\Yard equipment management program.csproj.GenerateResource.cache
+C:\sojin\c#\winform\YardEquipmentManagementProgram\Yard equipment management program\Yard equipment management program\obj\Debug\net8.0-windows\Yard equipment management program.GeneratedMSBuildEditorConfig.editorconfig
+C:\sojin\c#\winform\YardEquipmentManagementProgram\Yard equipment management program\Yard equipment management program\obj\Debug\net8.0-windows\Yard equipment management program.AssemblyInfoInputs.cache
+C:\sojin\c#\winform\YardEquipmentManagementProgram\Yard equipment management program\Yard equipment management program\obj\Debug\net8.0-windows\Yard equipment management program.AssemblyInfo.cs
+C:\sojin\c#\winform\YardEquipmentManagementProgram\Yard equipment management program\Yard equipment management program\obj\Debug\net8.0-windows\Yard equipment management program.csproj.CoreCompileInputs.cache
+C:\sojin\c#\winform\YardEquipmentManagementProgram\Yard equipment management program\Yard equipment management program\bin\Debug\net8.0-windows\Yard equipment management program.exe
+C:\sojin\c#\winform\YardEquipmentManagementProgram\Yard equipment management program\Yard equipment management program\bin\Debug\net8.0-windows\Yard equipment management program.deps.json
+C:\sojin\c#\winform\YardEquipmentManagementProgram\Yard equipment management program\Yard equipment management program\bin\Debug\net8.0-windows\Yard equipment management program.runtimeconfig.json
+C:\sojin\c#\winform\YardEquipmentManagementProgram\Yard equipment management program\Yard equipment management program\bin\Debug\net8.0-windows\Yard equipment management program.dll
+C:\sojin\c#\winform\YardEquipmentManagementProgram\Yard equipment management program\Yard equipment management program\bin\Debug\net8.0-windows\Yard equipment management program.pdb
+C:\sojin\c#\winform\YardEquipmentManagementProgram\Yard equipment management program\Yard equipment management program\obj\Debug\net8.0-windows\Yard equipment management program.dll
+C:\sojin\c#\winform\YardEquipmentManagementProgram\Yard equipment management program\Yard equipment management program\obj\Debug\net8.0-windows\refint\Yard equipment management program.dll
+C:\sojin\c#\winform\YardEquipmentManagementProgram\Yard equipment management program\Yard equipment management program\obj\Debug\net8.0-windows\Yard equipment management program.pdb
+C:\sojin\c#\winform\YardEquipmentManagementProgram\Yard equipment management program\Yard equipment management program\obj\Debug\net8.0-windows\Yard equipment management program.genruntimeconfig.cache
+C:\sojin\c#\winform\YardEquipmentManagementProgram\Yard equipment management program\Yard equipment management program\obj\Debug\net8.0-windows\ref\Yard equipment management program.dll

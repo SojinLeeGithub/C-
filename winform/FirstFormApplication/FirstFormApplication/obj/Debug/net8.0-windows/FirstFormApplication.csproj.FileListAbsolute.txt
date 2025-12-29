@@ -1,0 +1,17 @@
+C:\sojin\c#\winform\FirstFormApplication\FirstFormApplication\bin\Debug\net8.0-windows\FirstFormApplication.exe
+C:\sojin\c#\winform\FirstFormApplication\FirstFormApplication\bin\Debug\net8.0-windows\FirstFormApplication.deps.json
+C:\sojin\c#\winform\FirstFormApplication\FirstFormApplication\bin\Debug\net8.0-windows\FirstFormApplication.runtimeconfig.json
+C:\sojin\c#\winform\FirstFormApplication\FirstFormApplication\bin\Debug\net8.0-windows\FirstFormApplication.dll
+C:\sojin\c#\winform\FirstFormApplication\FirstFormApplication\bin\Debug\net8.0-windows\FirstFormApplication.pdb
+C:\sojin\c#\winform\FirstFormApplication\FirstFormApplication\obj\Debug\net8.0-windows\FirstFormApplication.Form1.resources
+C:\sojin\c#\winform\FirstFormApplication\FirstFormApplication\obj\Debug\net8.0-windows\FirstFormApplication.csproj.GenerateResource.cache
+C:\sojin\c#\winform\FirstFormApplication\FirstFormApplication\obj\Debug\net8.0-windows\FirstFormApplication.GeneratedMSBuildEditorConfig.editorconfig
+C:\sojin\c#\winform\FirstFormApplication\FirstFormApplication\obj\Debug\net8.0-windows\FirstFormApplication.AssemblyInfoInputs.cache
+C:\sojin\c#\winform\FirstFormApplication\FirstFormApplication\obj\Debug\net8.0-windows\FirstFormApplication.AssemblyInfo.cs
+C:\sojin\c#\winform\FirstFormApplication\FirstFormApplication\obj\Debug\net8.0-windows\FirstFormApplication.csproj.CoreCompileInputs.cache
+C:\sojin\c#\winform\FirstFormApplication\FirstFormApplication\obj\Debug\net8.0-windows\FirstFormApplication.dll
+C:\sojin\c#\winform\FirstFormApplication\FirstFormApplication\obj\Debug\net8.0-windows\refint\FirstFormApplication.dll
+C:\sojin\c#\winform\FirstFormApplication\FirstFormApplication\obj\Debug\net8.0-windows\FirstFormApplication.pdb
+C:\sojin\c#\winform\FirstFormApplication\FirstFormApplication\obj\Debug\net8.0-windows\FirstFormApplication.genruntimeconfig.cache
+C:\sojin\c#\winform\FirstFormApplication\FirstFormApplication\obj\Debug\net8.0-windows\ref\FirstFormApplication.dll
+C:\sojin\c#\winform\FirstFormApplication\FirstFormApplication\obj\Debug\net8.0-windows\FirstFormApplication.Properties.Resources.resources

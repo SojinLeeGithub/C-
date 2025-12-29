@@ -1,0 +1,16 @@
+C:\sojin\c#\winform\fourthFormApplication\FourthApplication\FourthApplication\bin\Debug\net8.0-windows\FourthApplication.exe
+C:\sojin\c#\winform\fourthFormApplication\FourthApplication\FourthApplication\bin\Debug\net8.0-windows\FourthApplication.deps.json
+C:\sojin\c#\winform\fourthFormApplication\FourthApplication\FourthApplication\bin\Debug\net8.0-windows\FourthApplication.runtimeconfig.json
+C:\sojin\c#\winform\fourthFormApplication\FourthApplication\FourthApplication\bin\Debug\net8.0-windows\FourthApplication.dll
+C:\sojin\c#\winform\fourthFormApplication\FourthApplication\FourthApplication\bin\Debug\net8.0-windows\FourthApplication.pdb
+C:\sojin\c#\winform\fourthFormApplication\FourthApplication\FourthApplication\obj\Debug\net8.0-windows\FourthApplication.Form1.resources
+C:\sojin\c#\winform\fourthFormApplication\FourthApplication\FourthApplication\obj\Debug\net8.0-windows\FourthApplication.csproj.GenerateResource.cache
+C:\sojin\c#\winform\fourthFormApplication\FourthApplication\FourthApplication\obj\Debug\net8.0-windows\FourthApplication.GeneratedMSBuildEditorConfig.editorconfig
+C:\sojin\c#\winform\fourthFormApplication\FourthApplication\FourthApplication\obj\Debug\net8.0-windows\FourthApplication.AssemblyInfoInputs.cache
+C:\sojin\c#\winform\fourthFormApplication\FourthApplication\FourthApplication\obj\Debug\net8.0-windows\FourthApplication.AssemblyInfo.cs
+C:\sojin\c#\winform\fourthFormApplication\FourthApplication\FourthApplication\obj\Debug\net8.0-windows\FourthApplication.csproj.CoreCompileInputs.cache
+C:\sojin\c#\winform\fourthFormApplication\FourthApplication\FourthApplication\obj\Debug\net8.0-windows\FourthApplication.dll
+C:\sojin\c#\winform\fourthFormApplication\FourthApplication\FourthApplication\obj\Debug\net8.0-windows\refint\FourthApplication.dll
+C:\sojin\c#\winform\fourthFormApplication\FourthApplication\FourthApplication\obj\Debug\net8.0-windows\FourthApplication.pdb
+C:\sojin\c#\winform\fourthFormApplication\FourthApplication\FourthApplication\obj\Debug\net8.0-windows\FourthApplication.genruntimeconfig.cache
+C:\sojin\c#\winform\fourthFormApplication\FourthApplication\FourthApplication\obj\Debug\net8.0-windows\ref\FourthApplication.dll

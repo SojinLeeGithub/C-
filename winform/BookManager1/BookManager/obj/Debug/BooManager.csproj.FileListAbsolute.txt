@@ -1,0 +1,13 @@
+D:\Cshop\BooManager\bin\Debug\BooManager.exe.config
+D:\Cshop\BooManager\bin\Debug\BooManager.exe
+D:\Cshop\BooManager\bin\Debug\BooManager.pdb
+D:\Cshop\BooManager\obj\Debug\BooManager.csproj.AssemblyReference.cache
+D:\Cshop\BooManager\obj\Debug\BooManager.Form1.resources
+D:\Cshop\BooManager\obj\Debug\BooManager.Properties.Resources.resources
+D:\Cshop\BooManager\obj\Debug\BooManager.csproj.GenerateResource.cache
+D:\Cshop\BooManager\obj\Debug\BooManager.csproj.CoreCompileInputs.cache
+D:\Cshop\BooManager\obj\Debug\BooManager.exe
+D:\Cshop\BooManager\obj\Debug\BooManager.pdb
+D:\Cshop\BooManager\obj\Debug\BooManager.exe.config
+D:\Cshop\BooManager\obj\Debug\BooManager.Form2.resources
+D:\Cshop\BooManager\obj\Debug\BooManager.Form3.resources

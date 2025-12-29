@@ -1,0 +1,72 @@
+<equipments>
+<equipment>
+    <equipmentId>1</equipmentId>
+    <equipmentCategory>용접/절단</equipmentCategory>
+    <equipmentName>플라즈마 절단기</equipmentName>
+    <equipmentStatus>양호</equipmentStatus>
+    <borrowedAt>0001-01-01 00:00:00</borrowedAt>
+    <isBorrowed>0</isBorrowed>
+    <renterId>0</renterId>
+    <renterName></renterName>
+</equipment>
+<equipment>
+    <equipmentId>3</equipmentId>
+    <equipmentCategory>중장비</equipmentCategory>
+    <equipmentName>굴삭기</equipmentName>
+    <equipmentStatus>불량</equipmentStatus>
+    <borrowedAt>2025-12-03 13:44:19</borrowedAt>
+    <isBorrowed>1</isBorrowed>
+    <renterId>3</renterId>
+    <renterName>최현우</renterName>
+</equipment>
+<equipment>
+    <equipmentId>4</equipmentId>
+    <equipmentCategory>전기장비</equipmentCategory>
+    <equipmentName>변압기</equipmentName>
+    <equipmentStatus>양호</equipmentStatus>
+    <borrowedAt>0001-01-01 00:00:00</borrowedAt>
+    <isBorrowed>0</isBorrowed>
+    <renterId>0</renterId>
+    <renterName></renterName>
+</equipment>
+<equipment>
+    <equipmentId>5</equipmentId>
+    <equipmentCategory>안전장비</equipmentCategory>
+    <equipmentName>안전화</equipmentName>
+    <equipmentStatus>불량</equipmentStatus>
+    <borrowedAt>0001-01-01 00:00:00</borrowedAt>
+    <isBorrowed>0</isBorrowed>
+    <renterId>0</renterId>
+    <renterName></renterName>
+</equipment>
+<equipment>
+    <equipmentId>6</equipmentId>
+    <equipmentCategory>안전장비</equipmentCategory>
+    <equipmentName>안전화</equipmentName>
+    <equipmentStatus>양호</equipmentStatus>
+    <borrowedAt>0001-01-01 00:00:00</borrowedAt>
+    <isBorrowed>0</isBorrowed>
+    <renterId>0</renterId>
+    <renterName></renterName>
+</equipment>
+<equipment>
+    <equipmentId>7</equipmentId>
+    <equipmentCategory>설치/시공</equipmentCategory>
+    <equipmentName>사다리차 </equipmentName>
+    <equipmentStatus>점검필요</equipmentStatus>
+    <borrowedAt>0001-01-01 00:00:00</borrowedAt>
+    <isBorrowed>0</isBorrowed>
+    <renterId>0</renterId>
+    <renterName></renterName>
+</equipment>
+<equipment>
+    <equipmentId>8</equipmentId>
+    <equipmentCategory>배관/유압</equipmentCategory>
+    <equipmentName>유압 프레셔</equipmentName>
+    <equipmentStatus>양호</equipmentStatus>
+    <borrowedAt>0001-01-01 00:00:00</borrowedAt>
+    <isBorrowed>0</isBorrowed>
+    <renterId>0</renterId>
+    <renterName></renterName>
+</equipment>
+</equipments>

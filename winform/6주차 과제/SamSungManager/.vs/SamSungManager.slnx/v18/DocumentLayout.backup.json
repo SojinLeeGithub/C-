@@ -1,0 +1,167 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\\uC0BC\uC131\uC911\uACF5\uC5C5\\\uC0BC\uC131\uC911\uACF5\uC5C5(C#)\\SamSungManager3\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0AF193AA-6790-4457-BB08-D0DBC03F4973}|SamSungManager.csproj|c:\\\uC0BC\uC131\uC911\uACF5\uC5C5\\\uC0BC\uC131\uC911\uACF5\uC5C5(c#)\\samsungmanager3\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0AF193AA-6790-4457-BB08-D0DBC03F4973}|SamSungManager.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0AF193AA-6790-4457-BB08-D0DBC03F4973}|SamSungManager.csproj|c:\\\uC0BC\uC131\uC911\uACF5\uC5C5\\\uC0BC\uC131\uC911\uACF5\uC5C5(c#)\\samsungmanager3\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{0AF193AA-6790-4457-BB08-D0DBC03F4973}|SamSungManager.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0AF193AA-6790-4457-BB08-D0DBC03F4973}|SamSungManager.csproj|c:\\\uC0BC\uC131\uC911\uACF5\uC5C5\\\uC0BC\uC131\uC911\uACF5\uC5C5(c#)\\samsungmanager3\\form3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0AF193AA-6790-4457-BB08-D0DBC03F4973}|SamSungManager.csproj|solutionrelative:form3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0AF193AA-6790-4457-BB08-D0DBC03F4973}|SamSungManager.csproj|C:\\\uC0BC\uC131\uC911\uACF5\uC5C5\\\uC0BC\uC131\uC911\uACF5\uC5C5(C#)\\SamSungManager3\\form3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{0AF193AA-6790-4457-BB08-D0DBC03F4973}|SamSungManager.csproj|solutionrelative:form3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0AF193AA-6790-4457-BB08-D0DBC03F4973}|SamSungManager.csproj|c:\\\uC0BC\uC131\uC911\uACF5\uC5C5\\\uC0BC\uC131\uC911\uACF5\uC5C5(c#)\\samsungmanager3\\datamanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0AF193AA-6790-4457-BB08-D0DBC03F4973}|SamSungManager.csproj|solutionrelative:datamanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0AF193AA-6790-4457-BB08-D0DBC03F4973}|SamSungManager.csproj|c:\\\uC0BC\uC131\uC911\uACF5\uC5C5\\\uC0BC\uC131\uC911\uACF5\uC5C5(c#)\\samsungmanager3\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0AF193AA-6790-4457-BB08-D0DBC03F4973}|SamSungManager.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0AF193AA-6790-4457-BB08-D0DBC03F4973}|SamSungManager.csproj|c:\\\uC0BC\uC131\uC911\uACF5\uC5C5\\\uC0BC\uC131\uC911\uACF5\uC5C5(c#)\\samsungmanager3\\equipments.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0AF193AA-6790-4457-BB08-D0DBC03F4973}|SamSungManager.csproj|solutionrelative:equipments.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0AF193AA-6790-4457-BB08-D0DBC03F4973}|SamSungManager.csproj|c:\\\uC0BC\uC131\uC911\uACF5\uC5C5\\\uC0BC\uC131\uC911\uACF5\uC5C5(c#)\\samsungmanager3\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0AF193AA-6790-4457-BB08-D0DBC03F4973}|SamSungManager.csproj|solutionrelative:form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0AF193AA-6790-4457-BB08-D0DBC03F4973}|SamSungManager.csproj|C:\\\uC0BC\uC131\uC911\uACF5\uC5C5\\\uC0BC\uC131\uC911\uACF5\uC5C5(C#)\\SamSungManager3\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{0AF193AA-6790-4457-BB08-D0DBC03F4973}|SamSungManager.csproj|solutionrelative:form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 334,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs [\uB514\uC790\uC778]",
+              "DocumentMoniker": "C:\\\uC0BC\uC131\uC911\uACF5\uC5C5\\\uC0BC\uC131\uC911\uACF5\uC5C5(C#)\\SamSungManager3\\Form1.cs",
+              "RelativeDocumentMoniker": "Form1.cs",
+              "ToolTip": "C:\\\uC0BC\uC131\uC911\uACF5\uC5C5\\\uC0BC\uC131\uC911\uACF5\uC5C5(C#)\\SamSungManager3\\Form1.cs [\uB514\uC790\uC778]",
+              "RelativeToolTip": "Form1.cs [\uB514\uC790\uC778]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T18:05:02.337Z",
+              "EditorCaption": " [\uB514\uC790\uC778]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "DataManager.cs",
+              "DocumentMoniker": "C:\\\uC0BC\uC131\uC911\uACF5\uC5C5\\\uC0BC\uC131\uC911\uACF5\uC5C5(C#)\\SamSungManager3\\DataManager.cs",
+              "RelativeDocumentMoniker": "DataManager.cs",
+              "ToolTip": "C:\\\uC0BC\uC131\uC911\uACF5\uC5C5\\\uC0BC\uC131\uC911\uACF5\uC5C5(C#)\\SamSungManager3\\DataManager.cs",
+              "RelativeToolTip": "DataManager.cs",
+              "ViewState": "AgIAAEAAAAAAAAAAAAAswGQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T18:17:18.766Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\\uC0BC\uC131\uC911\uACF5\uC5C5\\\uC0BC\uC131\uC911\uACF5\uC5C5(C#)\\SamSungManager3\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\\uC0BC\uC131\uC911\uACF5\uC5C5\\\uC0BC\uC131\uC911\uACF5\uC5C5(C#)\\SamSungManager3\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T17:43:03.375Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Form3.cs",
+              "DocumentMoniker": "C:\\\uC0BC\uC131\uC911\uACF5\uC5C5\\\uC0BC\uC131\uC911\uACF5\uC5C5(C#)\\SamSungManager3\\Form3.cs",
+              "RelativeDocumentMoniker": "Form3.cs",
+              "ToolTip": "C:\\\uC0BC\uC131\uC911\uACF5\uC5C5\\\uC0BC\uC131\uC911\uACF5\uC5C5(C#)\\SamSungManager3\\Form3.cs",
+              "RelativeToolTip": "Form3.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T17:05:47.235Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\\uC0BC\uC131\uC911\uACF5\uC5C5\\\uC0BC\uC131\uC911\uACF5\uC5C5(C#)\\SamSungManager3\\Form1.cs",
+              "RelativeDocumentMoniker": "Form1.cs",
+              "ToolTip": "C:\\\uC0BC\uC131\uC911\uACF5\uC5C5\\\uC0BC\uC131\uC911\uACF5\uC5C5(C#)\\SamSungManager3\\Form1.cs",
+              "RelativeToolTip": "Form1.cs",
+              "ViewState": "AgIAAGQBAAAAAAAAAAAmwHwBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T16:11:47.074Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Equipments.cs",
+              "DocumentMoniker": "C:\\\uC0BC\uC131\uC911\uACF5\uC5C5\\\uC0BC\uC131\uC911\uACF5\uC5C5(C#)\\SamSungManager3\\Equipments.cs",
+              "RelativeDocumentMoniker": "Equipments.cs",
+              "ToolTip": "C:\\\uC0BC\uC131\uC911\uACF5\uC5C5\\\uC0BC\uC131\uC911\uACF5\uC5C5(C#)\\SamSungManager3\\Equipments.cs",
+              "RelativeToolTip": "Equipments.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T18:17:18.315Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Form3.cs [\uB514\uC790\uC778]",
+              "DocumentMoniker": "C:\\\uC0BC\uC131\uC911\uACF5\uC5C5\\\uC0BC\uC131\uC911\uACF5\uC5C5(C#)\\SamSungManager3\\Form3.cs",
+              "RelativeDocumentMoniker": "Form3.cs",
+              "ToolTip": "C:\\\uC0BC\uC131\uC911\uACF5\uC5C5\\\uC0BC\uC131\uC911\uACF5\uC5C5(C#)\\SamSungManager3\\Form3.cs [\uB514\uC790\uC778]",
+              "RelativeToolTip": "Form3.cs [\uB514\uC790\uC778]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T17:05:42.846Z",
+              "EditorCaption": " [\uB514\uC790\uC778]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Form2.cs",
+              "DocumentMoniker": "C:\\\uC0BC\uC131\uC911\uACF5\uC5C5\\\uC0BC\uC131\uC911\uACF5\uC5C5(C#)\\SamSungManager3\\Form2.cs",
+              "RelativeDocumentMoniker": "Form2.cs",
+              "ToolTip": "C:\\\uC0BC\uC131\uC911\uACF5\uC5C5\\\uC0BC\uC131\uC911\uACF5\uC5C5(C#)\\SamSungManager3\\Form2.cs",
+              "RelativeToolTip": "Form2.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAAAiwNcAAABPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T16:18:44.762Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Form2.cs [\uB514\uC790\uC778]",
+              "DocumentMoniker": "C:\\\uC0BC\uC131\uC911\uACF5\uC5C5\\\uC0BC\uC131\uC911\uACF5\uC5C5(C#)\\SamSungManager3\\Form2.cs",
+              "RelativeDocumentMoniker": "Form2.cs",
+              "ToolTip": "C:\\\uC0BC\uC131\uC911\uACF5\uC5C5\\\uC0BC\uC131\uC911\uACF5\uC5C5(C#)\\SamSungManager3\\Form2.cs [\uB514\uC790\uC778]",
+              "RelativeToolTip": "Form2.cs [\uB514\uC790\uC778]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T16:10:19.286Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

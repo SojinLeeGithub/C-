@@ -1,0 +1,16 @@
+C:\sojin\c#\winform\chatbot\chatbot\chatbot\bin\Debug\net8.0-windows\chatbot.exe
+C:\sojin\c#\winform\chatbot\chatbot\chatbot\bin\Debug\net8.0-windows\chatbot.deps.json
+C:\sojin\c#\winform\chatbot\chatbot\chatbot\bin\Debug\net8.0-windows\chatbot.runtimeconfig.json
+C:\sojin\c#\winform\chatbot\chatbot\chatbot\bin\Debug\net8.0-windows\chatbot.dll
+C:\sojin\c#\winform\chatbot\chatbot\chatbot\bin\Debug\net8.0-windows\chatbot.pdb
+C:\sojin\c#\winform\chatbot\chatbot\chatbot\obj\Debug\net8.0-windows\chatbot.Form1.resources
+C:\sojin\c#\winform\chatbot\chatbot\chatbot\obj\Debug\net8.0-windows\chatbot.csproj.GenerateResource.cache
+C:\sojin\c#\winform\chatbot\chatbot\chatbot\obj\Debug\net8.0-windows\chatbot.GeneratedMSBuildEditorConfig.editorconfig
+C:\sojin\c#\winform\chatbot\chatbot\chatbot\obj\Debug\net8.0-windows\chatbot.AssemblyInfoInputs.cache
+C:\sojin\c#\winform\chatbot\chatbot\chatbot\obj\Debug\net8.0-windows\chatbot.AssemblyInfo.cs
+C:\sojin\c#\winform\chatbot\chatbot\chatbot\obj\Debug\net8.0-windows\chatbot.csproj.CoreCompileInputs.cache
+C:\sojin\c#\winform\chatbot\chatbot\chatbot\obj\Debug\net8.0-windows\chatbot.dll
+C:\sojin\c#\winform\chatbot\chatbot\chatbot\obj\Debug\net8.0-windows\refint\chatbot.dll
+C:\sojin\c#\winform\chatbot\chatbot\chatbot\obj\Debug\net8.0-windows\chatbot.pdb
+C:\sojin\c#\winform\chatbot\chatbot\chatbot\obj\Debug\net8.0-windows\chatbot.genruntimeconfig.cache
+C:\sojin\c#\winform\chatbot\chatbot\chatbot\obj\Debug\net8.0-windows\ref\chatbot.dll
